@@ -19,6 +19,7 @@ A free, beginner-friendly Quranic Arabic learning website, designed for learners
 - **Verse Explorer:** tap words in 15 Quranic passages for contextual meanings, grammar, roots where applicable, and precise source references.
 - **Listen:** open the corresponding verse on Quran.com for recitation; audio stays on the source website.
 - **Mistake Trainer:** revisit missed questions in a private, device-local retry queue without changing previous lesson scores.
+- **Listen & Repeat:** choose a Quranic vocabulary word, hear approximate spoken pronunciation from an installed local Arabic voice (or listen using the source website), record up to 15 seconds, and compare your own playback. No speech recognition or pronunciation score.
 - Review words over time and track progress locally in your browser.
 - Use it without an account, advertising, or paid API keys.
 
@@ -42,7 +43,7 @@ cd Lisan
 python3 -m http.server 8080 --directory docs
 ```
 
-Open [http://localhost:8080](http://localhost:8080). After the first online visit, supported browsers can use the service worker to cache the app for offline study. Your reading progress stays on that device.
+Open [http://localhost:8080](http://localhost:8080). After the first online visit, supported browsers can use the service worker to cache the app for offline study. Your reading progress stays on that device. Microphone practice requires HTTPS (or localhost) and a browser with microphone permission and MediaRecorder support. An installed Arabic voice is needed for local synthesized vocabulary pronunciation; it is not Quran recitation or tajwid.
 
 ## Learning methodology and sources
 
@@ -56,4 +57,4 @@ The intention reflection is optional and private; it is not presented as a requi
 
 ## Privacy
 
-Lessons, exercises, mistakes and progress are processed locally. External listening opens Quran.com; Lisan does not record audio or require a microphone. No user accounts, personal information, tracking, or server-side progress storage are required.
+Lessons, exercises, mistakes and progress are processed locally. External listening opens Quran.com. Optional Listen & Repeat requests microphone permission only when you click Record; the temporary in-memory recording is never uploaded or stored persistently, and is discarded on changing words or leaving the practice view. No microphone is required for other lessons. No user accounts, personal information, tracking, or server-side progress storage are required.
