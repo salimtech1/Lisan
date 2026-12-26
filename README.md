@@ -13,6 +13,7 @@ A free, beginner-friendly Quranic Arabic learning website, designed for learners
 ## Learn at your own pace
 
 - Begin with an optional private intention reflection and Quranic duas for learning.
+- Study in a clean, editorial reading layout. Choose warm paper, light, dark, or match your device, adjust Arabic text size, and hide or show Latin-letter transliteration from **Aa Reading settings**.
 - Learn the Arabic script, its vowel marks, and common particles and grammar.
 - Explore vocabulary, roots and verses from Al-Fatihah, Al-Ikhlas and a dua for knowledge.
 - Practice with flashcards, short quizzes and explanations.
@@ -57,4 +58,4 @@ The intention reflection is optional and private; it is not presented as a requi
 
 ## Privacy
 
-Lessons, exercises, mistakes and progress are processed locally. External listening opens Quran.com. Optional Listen & Repeat requests microphone permission only when you click Record; the temporary in-memory recording is never uploaded or stored persistently, and is discarded on changing words or leaving the practice view. No microphone is required for other lessons. No user accounts, personal information, tracking, or server-side progress storage are required.
+Lessons, exercises, mistakes, preferences and progress are processed locally. External listening opens Quran.com. Optional Listen & Repeat requests microphone permission only when you click Record; the temporary in-memory recording is never uploaded or stored persistently, and is discarded on changing words or leaving the practice view. No microphone is required for other lessons. No user accounts, personal information, tracking, or server-side progress storage are required.
