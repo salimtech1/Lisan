@@ -16,6 +16,9 @@ A free, beginner-friendly Quranic Arabic learning website, designed for learners
 - Learn the Arabic script, its vowel marks, and common particles and grammar.
 - Explore vocabulary, roots and verses from Al-Fatihah, Al-Ikhlas and a dua for knowledge.
 - Practice with flashcards, short quizzes and explanations.
+- **Verse Explorer:** tap words in 15 Quranic passages for contextual meanings, grammar, roots where applicable, and precise source references.
+- **Listen:** open the corresponding verse on Quran.com for recitation; audio stays on the source website.
+- **Mistake Trainer:** revisit missed questions in a private, device-local retry queue without changing previous lesson scores.
 - Review words over time and track progress locally in your browser.
 - Use it without an account, advertising, or paid API keys.
 
@@ -53,4 +56,4 @@ The intention reflection is optional and private; it is not presented as a requi
 
 ## Privacy
 
-Lessons, exercises and progress are processed locally. No user accounts, personal information, tracking, or server-side progress storage are required.
+Lessons, exercises, mistakes and progress are processed locally. External listening opens Quran.com; Lisan does not record audio or require a microphone. No user accounts, personal information, tracking, or server-side progress storage are required.
