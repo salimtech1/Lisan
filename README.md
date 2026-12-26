@@ -1,0 +1,46 @@
+<div align="center">
+
+# Lisan · لسان
+
+**Learn Arabic. Understand the Quran.**
+
+A free, beginner-friendly Quranic Arabic learning website, designed for learners who want to understand the words they encounter in the Quran and their prayers.
+
+**[Open Lisan](https://salimtech1.github.io/Lisan/)**
+
+</div>
+
+## Learn at your own pace
+
+- Begin with an optional private intention reflection and Quranic duas for learning.
+- Learn the Arabic script, its vowel marks, and common particles and grammar.
+- Explore vocabulary, roots and verses from Al-Fatihah, Al-Ikhlas and a dua for knowledge.
+- Practice with flashcards, short quizzes and explanations.
+- Review words over time and track progress locally in your browser.
+- Use it without an account, advertising, or paid API keys.
+
+## Run locally
+
+No framework, account or build service is required. Clone this repository and serve the `docs/` directory over HTTP:
+
+```bash
+git clone https://github.com/salimtech1/Lisan.git
+cd Lisan
+python3 -m http.server 8080 --directory docs
+```
+
+Open [http://localhost:8080](http://localhost:8080). After the first online visit, supported browsers can use the service worker to cache the app for offline study. Your reading progress stays on that device.
+
+## Learning methodology and sources
+
+- Quranic passages are referenced by surah and ayah, linked to [Quran.com](https://quran.com/).
+- Linguistic concepts are cross-checked against the [Quranic Arabic Corpus](https://corpus.quran.com/documentation/).
+- Bundled Noto Naskh Arabic font: [font license](docs/FONT-LICENSE.txt).
+- The text uses simplified Arabic orthography for learning, not a complete mushaf. Short English glosses are teaching aids, not authoritative full tafsir.
+- Transliteration is approximate. Consult a qualified teacher for pronunciation, recitation, and deeper interpretation.
+
+The intention reflection is optional and private; it is not presented as a required formula or religious obligation. Lisan is a learning tool, not a source of religious rulings.
+
+## Privacy
+
+Lessons, exercises and progress are processed locally. No user accounts, personal information, tracking, or server-side progress storage are required.
