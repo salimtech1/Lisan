@@ -6,7 +6,7 @@
 
 A free, beginner-friendly Quranic Arabic learning website, designed for learners who want to understand the words they encounter in the Quran and their prayers.
 
-**[Open Lisan](https://salimtech1.github.io/Lisan/)**
+**[Open Lisan](https://salimtech1.github.io/Lisan/)** · [Alternate live site](https://arabic-for-muslims.sarimu-7620.chatgpt.site)
 
 </div>
 
@@ -18,6 +18,16 @@ A free, beginner-friendly Quranic Arabic learning website, designed for learners
 - Practice with flashcards, short quizzes and explanations.
 - Review words over time and track progress locally in your browser.
 - Use it without an account, advertising, or paid API keys.
+
+## Screenshots
+
+[![Lisan welcome dashboard](screenshots/home.jpg)](https://salimtech1.github.io/Lisan/)
+
+| Renew your intention | Quranic Arabic lesson |
+| :---: | :---: |
+| ![Optional intention reflection and Quranic dua](screenshots/intention.jpg) | ![Arabic script lesson with source citations](screenshots/lesson.jpg) |
+
+![Interactive flashcard showing letter and meaning](screenshots/flashcard.jpg)
 
 ## Run locally
 
