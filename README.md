@@ -32,7 +32,11 @@ A free, beginner-friendly Quranic Arabic learning website, designed for learners
 | :---: | :---: |
 | ![Optional intention reflection and Quranic dua](screenshots/intention.jpg) | ![Arabic script lesson with source citations](screenshots/lesson.jpg) |
 
-![Interactive flashcard showing letter and meaning](screenshots/flashcard.jpg)
+| Reading preferences | Dark theme |
+| :---: | :---: |
+| ![Appearance and text size controls](screenshots/settings.jpg) | ![Dark mode reading settings](screenshots/dark.jpg) |
+
+![Interactive Arabic flashcard prompt](screenshots/flashcard.jpg)
 
 ## Run locally
 
